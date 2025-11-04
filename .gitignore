@@ -1,0 +1,46 @@
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# AWS/Amplify Generated Files (Do not commit these)
+.aws/
+amplify/#current-cloud-backend/
+amplify/.amplify-sandbox/
+amplify/backend.out/
+amplify/mock-data/
+amplify/artifacts/
+amplify/amplify-meta.json
+amplify/.config/local-*
+amplify/team-provider-info.json
+
+# Amplify Outputs (Let Amplify generate these during build)
+amplifyconfiguration.json
+
+# Node modules & builds
+node_modules/
+dist/
+dist-ssr/
+build/
+.out/
+.next/
+*.local
+
+# Environment files
+.env
+.env.*
+*.aws
+
+# Editor / OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
